@@ -23,9 +23,12 @@ iii) Plot the graph: VCE vs IC for a constant IB.
 
 circuit diagram:
 
+<img width="1920" height="1080" alt="Screenshot (54)" src="https://github.com/user-attachments/assets/f36e4a11-35c3-47f6-9134-ac57b191b151" />
+
 
 simulation result:
 
+<img width="1920" height="1080" alt="Screenshot (55)" src="https://github.com/user-attachments/assets/cb045e6a-093c-45b8-a2a6-7a519eedf3ef" />
 
 
 Result:
